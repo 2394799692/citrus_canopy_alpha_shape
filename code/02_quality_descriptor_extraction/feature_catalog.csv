@@ -1,0 +1,70 @@
+Index,Feature,Category,Unit,Description,Density_only_order,Transfer_order,Full_quality_order
+1,point_count,Global extent / count,count,Number of points in the current cloud,,,45
+2,log10_point_count,Global extent / count,1,Base-10 logarithm of point count,,,46
+3,bbox_dx_m,Global extent / count,m,Axis-aligned X extent,,,47
+4,bbox_dy_m,Global extent / count,m,Axis-aligned Y extent,,,48
+5,bbox_dz_m,Global extent / count,m,Axis-aligned Z extent,,,49
+6,bbox_horizontal_area_m2,Global extent / count,m^2,Product of X and Y extents,,,50
+7,bbox_volume_m3,Global extent / count,m^3,"Product of X, Y and Z extents",,,51
+8,bbox_diagonal_m,Global extent / count,m,Euclidean norm of the three axis extents,,,52
+9,horizontal_scale_m,Global extent / count,m,Square root of the X–Y extent product,,,53
+10,point_density_bbox_m3,Global extent / count,points/m^3,Point count divided by bounding-box volume,,,54
+11,spacing_proxy_3d_m,NN spacing,m,Cube root of bounding-box volume per point,,,55
+12,height_to_horizontal_scale,Global extent / count,1,Z extent divided by the horizontal scale,,1,1
+13,nn_query_n,NN spacing,count,Number of query points used for nearest neighbors,,,
+14,nn_mean_m,NN spacing,m,Mean nearest-neighbor distance,,,56
+15,nn_median_m,NN spacing,m,Median nearest-neighbor distance,1,,57
+16,nn_sd_m,NN spacing,m,Sample SD of nearest-neighbor distance,,,58
+17,nn_cv,NN spacing,1,Nearest-neighbor distance CV,,2,2
+18,nn_q10_m,NN spacing,m,10th percentile of nearest-neighbor distance,,,59
+19,nn_q90_m,NN spacing,m,90th percentile of nearest-neighbor distance,,,60
+20,nn_q90_q10_ratio,NN spacing,1,90th-to-10th percentile ratio,,3,3
+21,voxel_grid,Voxel 12³ grid,count,Bins per axis in the normalized voxel grid,,,
+22,voxel_occupied_count,Voxel 12³ grid,count,Number of occupied voxels,,,
+23,voxel_occupancy_fraction,Voxel 12³ grid,1,Occupied fraction of the normalized voxel grid,,7,7
+24,voxel_empty_fraction,Voxel 12³ grid,1,Empty fraction of the normalized voxel grid,,,
+25,voxel_count_cv_occupied,Voxel 12³ grid,1,Sample CV of point counts among occupied voxels,,8,8
+26,voxel_entropy_occupied,Voxel 12³ grid,1,Shannon count entropy divided by log of occupied voxel count,,9,9
+27,pca_eig1,PCA / anisotropy,m^2,Largest eigenvalue of sampled 3-D covariance,,,
+28,pca_eig2,PCA / anisotropy,m^2,Middle eigenvalue of sampled 3-D covariance,,,
+29,pca_eig3,PCA / anisotropy,m^2,Smallest eigenvalue of sampled 3-D covariance,,,
+30,pca_prop1,PCA / anisotropy,1,Largest 3-D eigenvalue divided by their sum,,10,10
+31,pca_prop2,PCA / anisotropy,1,Middle 3-D eigenvalue divided by their sum,,11,11
+32,pca_prop3,PCA / anisotropy,1,Smallest 3-D eigenvalue divided by their sum,,12,12
+33,pca_linearity,PCA / anisotropy,1,Difference of largest and middle 3-D eigenvalues divided by the largest,,13,13
+34,pca_planarity,PCA / anisotropy,1,Difference of middle and smallest 3-D eigenvalues divided by the largest,,14,14
+35,pca_scattering,PCA / anisotropy,1,Smallest 3-D eigenvalue divided by the largest,,15,15
+36,pca_horizontal_anisotropy,PCA / anisotropy,1,Difference of two horizontal eigenvalues divided by the larger,,16,16
+37,centroid_bbox_offset_norm,Global extent / count,1,Distance between current point centroid and bounding-box center divided by the box diagonal,,17,17
+38,pc1_skew,Axis profile / symmetry,1,Population moment skewness along the first 3-D principal axis,,18,18
+39,pc2_skew,Axis profile / symmetry,1,Population moment skewness along the second 3-D principal axis,,19,19
+40,z_skew,Axis profile / symmetry,1,Population moment skewness along the vertical axis,,20,20
+41,pc1_kurtosis,Axis profile / symmetry,1,Population moment kurtosis (Pearson convention) along the first 3-D principal axis,,21,21
+42,pc2_kurtosis,Axis profile / symmetry,1,Population moment kurtosis (Pearson convention) along the second 3-D principal axis,,22,22
+43,z_kurtosis,Axis profile / symmetry,1,Population moment kurtosis (Pearson convention) along the vertical axis,,23,23
+44,pc1_quantile_asymmetry,Axis profile / symmetry,1,Signed interquantile asymmetry along the first 3-D principal axis,,24,24
+45,pc2_quantile_asymmetry,Axis profile / symmetry,1,Signed interquantile asymmetry along the second 3-D principal axis,,25,25
+46,z_quantile_asymmetry,Axis profile / symmetry,1,Signed interquantile asymmetry along the vertical axis,,26,26
+47,pc1_profile_cv,Axis profile / symmetry,1,Sample CV of axis-profile bin counts along the first 3-D principal axis,,27,27
+48,pc1_profile_entropy,Axis profile / symmetry,1,Axis-profile entropy divided by log of bin count along the first 3-D principal axis,,28,28
+49,pc1_profile_min_to_mean,Axis profile / symmetry,1,Minimum axis-profile bin count divided by the mean along the first 3-D principal axis,,29,29
+50,pc1_edge_imbalance,Axis profile / symmetry,1,Absolute difference of first and last bin counts divided by the mean along the first 3-D principal axis,,30,30
+51,pc1_profile_max_jump,Axis profile / symmetry,1,Largest adjacent bin-count difference divided by the mean along the first 3-D principal axis,,31,31
+52,pc2_profile_cv,Axis profile / symmetry,1,Sample CV of axis-profile bin counts along the second 3-D principal axis,,32,32
+53,pc2_profile_entropy,Axis profile / symmetry,1,Axis-profile entropy divided by log of bin count along the second 3-D principal axis,,33,33
+54,pc2_profile_min_to_mean,Axis profile / symmetry,1,Minimum axis-profile bin count divided by the mean along the second 3-D principal axis,,34,34
+55,pc2_edge_imbalance,Axis profile / symmetry,1,Absolute difference of first and last bin counts divided by the mean along the second 3-D principal axis,,35,35
+56,pc2_profile_max_jump,Axis profile / symmetry,1,Largest adjacent bin-count difference divided by the mean along the second 3-D principal axis,,36,36
+57,z_profile_cv,Axis profile / symmetry,1,Sample CV of axis-profile bin counts along the vertical axis,,37,37
+58,z_profile_entropy,Axis profile / symmetry,1,Axis-profile entropy divided by log of bin count along the vertical axis,,38,38
+59,z_profile_min_to_mean,Axis profile / symmetry,1,Minimum axis-profile bin count divided by the mean along the vertical axis,,39,39
+60,z_edge_imbalance,Axis profile / symmetry,1,Absolute difference of first and last bin counts divided by the mean along the vertical axis,,40,40
+61,z_profile_max_jump,Axis profile / symmetry,1,Largest adjacent bin-count difference divided by the mean along the vertical axis,,41,41
+62,angular_coverage_fraction,Angular gap (36-bin),1,Occupied azimuthal bins divided by 36,,42,42
+63,angular_entropy,Angular gap (36-bin),1,Azimuthal count entropy divided by log of 36,,43,43
+64,angular_max_gap_deg,Angular gap (36-bin),deg,Longest circular run of empty azimuth bins expressed in degrees,,44,44
+65,nn_median_over_bbox_diag,NN spacing,1,Median nearest-neighbor distance divided by bounding-box diagonal,,4,4
+66,nn_q90_over_bbox_diag,NN spacing,1,90th-percentile nearest-neighbor distance divided by bounding-box diagonal,,5,5
+67,spacing_proxy_over_bbox_diag,NN spacing,1,Cube-root spacing proxy divided by bounding-box diagonal,,6,6
+68,ModelAlpha,Candidate scale α (m),m,Candidate Alpha Shape radius,2,45,61
+69,LogAlpha,ln(ModelAlpha),1,Natural log of the numerical radius in metres,3,46,62
